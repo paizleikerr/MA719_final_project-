@@ -1,1 +1,1 @@
-# MA719_final_project-
+# MA719_final_project- This project is an analysis of the dataset penguins.csv. This is an analysis and comparison of the dataset, to analyse the penguins on each island and compare any differences. I was asking the question "do penguins on one island differ from those on another --- and is that really an island effect?" I found there may have been an island effect, as the amount of penguins on each island were different. There were also differences between the average weight, bill length and flipper length between each island. 
